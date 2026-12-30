@@ -12,7 +12,6 @@
     <option name="ignoredFiles">
       <set>
         <option value="$PROJECT_DIR$/fibonacci-client/pom.xml" />
-        <option value="$PROJECT_DIR$/fibonacci-service/pom.xml" />
       </set>
     </option>
   </component>
